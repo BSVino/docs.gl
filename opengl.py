@@ -522,8 +522,8 @@ command_categories = OrderedDict([
     "glDrawElementsInstancedBaseInstance", "glDrawRangeElementsBaseVertex", "glDrawElementsIndirect",
     "glDrawElementsInstancedBaseVertex", "glDrawElementsInstancedBaseVertexBaseInstance", 
     "glGetVertexArrayIndexed", "glGetVertexArrayiv", "glInvalidateBufferData", "glInvalidateBufferSubData",
-    "glMapBufferRange", "glMultiDrawArraysIndirect", "glMultiDrawElementsBaseVertex", 
-    "glMultiDrawElementsIndirect", "glPatchParameter", "glPrimitiveRestartIndex", "glProvokingVertex",
+     "glMapBufferRange", "glMultiDrawArraysIndirect", "glMultiDrawArraysIndirectCount", "glMultiDrawElementsBaseVertex", 
+    "glMultiDrawElementsIndirect", "glMultiDrawElementsIndirectCount", "glPatchParameter", "glPrimitiveRestartIndex", "glProvokingVertex",
   ] ),
   ( "State Management", [
     # Anything that affects the state machine
@@ -531,7 +531,7 @@ command_categories = OrderedDict([
     "glDepthRange", "glDepthRangef", "glHint", "glFrontFace",  "glLineWidth", "glCullFace", 
     "glPolygonMode", "glScissor", "glPointSize",  "glBlendFunc", "glStencilOp", "glDepthFunc", 
     "glPixelStore", "glPixelStorei", "glGet", "glGetError", "glIsEnabled", "glViewport",
-    "glPolygonOffset", "glSampleCoverage", "glBlendFuncSeparate", "glPointParameter", "glBlendColor", 
+    "glPolygonOffset", "glPolygonOffsetClamp", "glSampleCoverage", "glBlendFuncSeparate", "glPointParameter", "glBlendColor", 
     "glBlendEquation", "glStencilOpSeparate", "glStencilFuncSeparate", "glStencilMaskSeparate", 
     "glClampColor", "glBlendEquationSeparate", "glClipControl", "glDepthRangeArray",
     "glDepthRangeIndexed", "glScissorArray", "glScissorIndexed", "glViewportArray", 
