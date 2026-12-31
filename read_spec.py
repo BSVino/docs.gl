@@ -115,6 +115,25 @@ def test_replacements(gldir, command):
   if not shared.find_command_file(gldir, command_test) == False:
     return command_test
 
+    # OpenGL 4.6: glGetQueryBufferObject* -> glGetQueryObject
+  command_test = command.replace("QueryBufferObject", "QueryObject")
+  if command_test != command:
+    test = test_extensions(gldir, command_test)
+    if len(test):
+      return test
+
+  # OpenGL 4.6: glSpecializeShader -> glShaderBinary
+  if command == "glSpecializeShader":
+    return "glShaderBinary"
+
+  return command
+
+
+
+
+
+
+
   return command
 
 gltree = ET.parse('specs/gl.xml')
@@ -131,7 +150,9 @@ for feature in glroot:
 
   if feature.attrib['api'] == 'gl' or feature.attrib['api'][0:4] == 'gles':
     gles = feature.attrib['api'][0:4] == 'gles'
-    
+    if gles and feature.attrib['number'] == '3.2':
+      continue
+
     gl_prefix = 'gl'
     if gles:
       gl_prefix = 'es'

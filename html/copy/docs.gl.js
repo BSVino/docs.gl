@@ -27,6 +27,8 @@ function gl_printable_name(name) {
 		return "OpenGL 4.4";
 	if (name == "gl45")
 		return "OpenGL 4.5";
+	if(name == "gl46")
+		return "OpenGL 4.6";
 	if (name == "el10")
 		return "GLSL ES 1.0";
 	if (name == "el30")
